@@ -1,6 +1,6 @@
 
 import './App.css';
-import CardSlider from './components/Slider';
+import CardSlider from './Slide';
 function App() {
   return (
     <div className="App">

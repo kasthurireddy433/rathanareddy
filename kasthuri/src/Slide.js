@@ -59,8 +59,8 @@ function CardSlider() {
       <h2
         style={{
           
-          marginBottom: "25px",
-          fontSize: "clamp(24px, 5vw, 50Spx)",
+          marginBottom: "24px",
+          fontSize: "clamp(24px, 5vw, 50px)",
           fontFamily:"SF Pro Display, SF Pro Icons, Helvetica Neue, Helvetica, Arial, sans-serif",
           fontWeight: "700",
           letterSpacing: ".004em",
@@ -156,4 +156,4 @@ function CardSlider() {
     </div>
   );
 }
-export default CardSlider;
+export default CardSlider
